@@ -1,0 +1,96 @@
+<!DOCTYPE html> 
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="index.css">
+        <title>Unlock</title>
+    </head>
+    <body>
+        
+        <nav>
+            <div id="timer" class="container"></div>
+        </nav>
+        <button id="start" class="start" onclick="action()">Start</button>
+
+        <div id="acceuil" class="hidden">
+            <button id="button_punition" onclick="enlever_temps(this)">
+                <img src="penalite.png" alt="icone" class="icone">
+            </button>
+
+            <button id="button_machine" onclick="machine(this)">
+                <img src="icone_machine.png" alt="icone" class="icone">
+            </button>
+
+            <button id="button_cadena" onclick="entrer_code(this)">
+                <img src="icone_cadena.png" alt="icone" class="icone">
+            </button>
+            
+            <button id="button_indice" onclick="demander_indice(this)">
+                <img src="icone_indice.png" alt="icone" class="icone">
+            </button>
+
+            <button id="button_revoir_indice" onclick="revoir_indice(0)">
+                <img src="icone_review.png" alt="icone" class="icone">
+            </button>
+        </div>
+
+        <div class="centre_ecran">
+            <div id="digicode" class="digicode hidden">
+                <div id="ecran"></div>
+                <div class="clavier">
+                    <button id="touche_1" class="touche " onclick="ajouter_chiffre_digicode('1')">1</button>
+                    <button id="touche_2" class="touche " onclick="ajouter_chiffre_digicode('2')">2</button>
+                    <button id="touche_3" class="touche " onclick="ajouter_chiffre_digicode('3')">3</button>
+                    <button id="touche_4" class="touche " onclick="ajouter_chiffre_digicode('4')">4</button>
+                    <button id="touche_5" class="touche " onclick="ajouter_chiffre_digicode('5')">5</button>
+                    <button id="touche_6" class="touche " onclick="ajouter_chiffre_digicode('6')">6</button>
+                    <button id="touche_7" class="touche " onclick="ajouter_chiffre_digicode('7')">7</button>
+                    <button id="touche_8" class="touche " onclick="ajouter_chiffre_digicode('8')">8</button>
+                    <button id="touche_9" class="touche " onclick="ajouter_chiffre_digicode('9')">9</button>
+                    <button id="touche_c" class="touche " onclick="ajouter_chiffre_digicode('c')">C</button>
+                    <button id="touche_0" class="touche " onclick="ajouter_chiffre_digicode('0')">0</button>
+                    <button id="touche_ok" class="touche ">OK</button>
+                    <button id="touche_retour_digicode" class="touche_retour_digicode" onclick="retour_digicode()">X</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="centre_ecran">
+            <div id="zone_bouton_revoir_indice" class="zone_bouton_revoir_indice hidden">
+                <div id="clavier_revoir_indice" class="clavier_revoir_indice">
+                    <button id="touche_indice_1" class="touche" onclick="bouton_revoir_indice(this)">?</button>
+                    <button id="touche_indice_2" class="touche" onclick="bouton_revoir_indice(this)">?</button>
+                    <button id="touche_indice_3" class="touche" onclick="bouton_revoir_indice(this)">?</button>
+                    <button id="touche_indice_4" class="touche" onclick="bouton_revoir_indice(this)">?</button>
+                    <button id="touche_indice_5" class="touche" onclick="bouton_revoir_indice(this)">?</button>
+                    <button id="touche_indice_6" class="touche" onclick="bouton_revoir_indice(this)">?</button>
+                    <button id="touche_indice_7" class="touche" onclick="bouton_revoir_indice(this)">?</button>
+                    <button id="touche_indice_8" class="touche" onclick="bouton_revoir_indice(this)">?</button>
+                    <button id="touche_indice_9" class="touche" onclick="bouton_revoir_indice(this)">?</button>
+                    <button id="touche_indice_gauche" class="touche" onclick="page_precedente_revoir_indice()">&lt</button>
+                    <button id="touche_retour_digicode" class="touche_retour_digicode" onclick="retour_revoir_indice()">X</button>
+                    <button id="touche_indice_droite" class="touche" onclick="page_suivante_revoir_indice()">&gt</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="popup">
+            <div id="popup_content">
+                <p id="popup_message"></p>
+                <button onclick="fermer_popup()">OK</button>
+            </div>
+        </div>
+        <div id="machine_90" class="machine_90 hidden">
+            <button id="bouton_machine_90_1" class="bouton_rond hidden" onclick="passage_machine_90(this)"></button>
+            <button id="bouton_machine_90_2" class="bouton_rond hidden" onclick="passage_machine_90(this)"></button>
+            <button id="bouton_machine_90_3" class="bouton_rond hidden" onclick="passage_machine_90(this)"></button>
+            <button id="bouton_machine_90_ok" class="bouton_vert hidden" onclick="passage_machine_90_ok(this)"></button>
+        </div>
+
+
+
+
+        <script src="index.js"></script>
+    </body>
+</html>

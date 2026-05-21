@@ -1,0 +1,262 @@
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: #000000;
+    font-size: 100px;
+    margin: 50px;
+}
+
+body {
+    margin: 0;
+    background-image: url("fond_ecran.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-attachment: fixed;
+}
+
+.container {
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 0.5em;
+    background-color: white;
+    height: 80px;
+    width: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.5%;
+}
+
+.start {
+    display: flex;
+    justify-content: center;
+    font-size: 80px;
+    margin: 10px 20px;
+    border-radius: 0.2em;
+    position: fixed;
+    left: 43%;
+    top: 55%
+}
+
+#button_punition {
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    position: fixed;
+    left: 46%;
+    top: 47%;
+    height:120px;
+    width : 120px;
+    padding: 0;
+}
+
+.icone {
+    border-radius: 50%;
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+#button_machine {
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    position: fixed;
+    left: 53%;
+    top: 34%;
+    height:120px;
+    width : 120px;
+    padding: 0;
+}
+
+#button_cadena {
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    position: fixed;
+    left: 53%;
+    top: 60%;
+    height:120px;
+    width : 120px;
+    padding: 0;
+}
+
+#button_indice {
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    position: fixed;
+    left: 39%;
+    top: 34%;
+    height:120px;
+    width : 120px;
+    padding: 0;
+}
+
+#button_revoir_indice {
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    position: fixed;
+    left: 39%;
+    top: 60%;
+    height:120px;
+    width : 120px;
+    padding: 0;
+}
+
+.clavier {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    flex-wrap:wrap;
+}
+
+.clavier_revoir_indice{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    height: 250px;
+    width: 300px;
+}
+
+.touche {
+    flex-wrap: wrap;
+    height: 60px;
+    width: 80px;
+    font-size: 24px;
+    cursor: pointer;
+    box-sizing: border-box;
+    border-radius: 0.5em;
+}
+
+.touche_retour_digicode{
+    flex-wrap: wrap;
+    font-size: 24px;
+    left:60%;
+    top:85%;
+    border-radius: 50%;
+    height: 60px;
+    width: 80px;
+}
+
+#ecran {
+    height: 40px;
+    border: 2px solid black;
+    margin-bottom: 10px;
+    padding: 5px;
+    font-size: 24px;
+    text-align: center;
+    color: black;
+}
+
+.digicode {
+    width: 300px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.centre_ecran {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+
+}
+
+#popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index:999;
+}
+
+#popup_content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 250px;
+}
+
+#popup_message {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.machine_90 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background-image: url("Salle_trois_couloirs.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 300px;
+
+}
+
+.bouton_rond{
+    border-radius: 50%;
+    display: flex; 
+    margin: 65px;
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border:none;
+}
+
+.bouton_vert{
+    background-color: green;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    width: 30px;
+    height: 30px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.active{
+    background-color: blue;
+}
+
+.zone_bouton_revoir_indice{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: fixed;
+}
+
+
+
+.hidden {
+    display: none;
+}
+
+.hidden_visi {
+    visibility: hidden;
+}
